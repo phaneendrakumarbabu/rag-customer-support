@@ -1,0 +1,134 @@
+[
+  {
+    "question": "What is the refund policy for new subscriptions?",
+    "ground_truth_answer": "We offer a 14-day money-back guarantee for all new subscriptions. Cancellations within 14 days receive a full refund by contacting billing@cloudscale.io. Pro-rated refunds are not provided after 14 days.",
+    "expected_sources": ["billing_and_subscriptions.md"],
+    "category": "billing"
+  },
+  {
+    "question": "How much does the Pro Plan cost and what does it include?",
+    "ground_truth_answer": "The Pro Plan costs $99/month per workspace. It includes up to 25 team members, 100GB storage, advanced analytics, and standard API access (50,000 requests/day).",
+    "expected_sources": ["billing_and_subscriptions.md"],
+    "category": "billing"
+  },
+  {
+    "question": "What discount do I get if I choose annual billing?",
+    "ground_truth_answer": "Choosing annual billing provides a 20% discount compared to monthly billing.",
+    "expected_sources": ["billing_and_subscriptions.md"],
+    "category": "billing"
+  },
+  {
+    "question": "What payment methods does CloudScale accept?",
+    "ground_truth_answer": "CloudScale accepts major credit cards (Visa, MasterCard, American Express, Discover), PayPal, and ACH wire transfers for annual Enterprise billing.",
+    "expected_sources": ["billing_and_subscriptions.md"],
+    "category": "billing"
+  },
+  {
+    "question": "How do I reset my admin 2FA if I lost my phone?",
+    "ground_truth_answer": "You can use one of your 10 emergency backup recovery codes. If backup codes are lost, an account owner must contact security-support@cloudscale.io with ID verification.",
+    "expected_sources": ["account_security.md"],
+    "category": "security"
+  },
+  {
+    "question": "What should I do if my API key is leaked?",
+    "ground_truth_answer": "Immediately revoke the leaked API key via Settings > Security > API Keys in the CloudScale dashboard.",
+    "expected_sources": ["account_security.md"],
+    "category": "security"
+  },
+  {
+    "question": "What happens when I hit HTTP status 429?",
+    "ground_truth_answer": "HTTP status 429 means Rate Limit Exceeded. Implement exponential backoff in your code and honor the Retry-After header provided in the response.",
+    "expected_sources": ["api_integration_guide.md", "troubleshooting_common_errors.md"],
+    "category": "api"
+  },
+  {
+    "question": "How are webhook signatures verified?",
+    "ground_truth_answer": "Webhook signatures are signed using HMAC-SHA256 with your secret key. You verify the X-CloudScale-Signature header on incoming payloads.",
+    "expected_sources": ["api_integration_guide.md", "integrations_and_webhooks.md"],
+    "category": "api"
+  },
+  {
+    "question": "What causes an Error 401 Unauthorized?",
+    "ground_truth_answer": "Error 401 occurs due to a missing or invalid API key in the Authorization header or if the key has been revoked.",
+    "expected_sources": ["troubleshooting_common_errors.md"],
+    "category": "troubleshooting"
+  },
+  {
+    "question": "How long does data erasure under GDPR take?",
+    "ground_truth_answer": "Data erasure requests submitted to privacy@cloudscale.io are completed within 30 days of identity confirmation.",
+    "expected_sources": ["data_privacy_gdpr.md"],
+    "category": "privacy"
+  },
+  {
+    "question": "When are inactive workspaces permanently deleted?",
+    "ground_truth_answer": "Workspaces inactive for over 365 days are queued for archival, with warning emails sent at 30 days and 7 days prior to permanent deletion.",
+    "expected_sources": ["data_privacy_gdpr.md"],
+    "category": "privacy"
+  },
+  {
+    "question": "How do I create my first workspace in CloudScale?",
+    "ground_truth_answer": "After login, click '+ New Workspace', enter a workspace name, choose a subscription plan, and invite team members by entering their email addresses.",
+    "expected_sources": ["onboarding_getting_started.md"],
+    "category": "onboarding"
+  },
+  {
+    "question": "How do I install the CloudScale CLI on macOS?",
+    "ground_truth_answer": "Run: curl -sSL https://get.cloudscale.io/cli | bash, then authenticate with: cloudscale auth login",
+    "expected_sources": ["onboarding_getting_started.md"],
+    "category": "onboarding"
+  },
+  {
+    "question": "What is the difference between Admin and Member roles?",
+    "ground_truth_answer": "Admins can manage members, integrations, and settings but cannot delete the workspace or change billing. Members have standard access to create and manage resources but cannot manage other members.",
+    "expected_sources": ["team_management_permissions.md"],
+    "category": "team_management"
+  },
+  {
+    "question": "How many Owners can a workspace have?",
+    "ground_truth_answer": "A workspace can have a maximum of 2 Owners.",
+    "expected_sources": ["team_management_permissions.md"],
+    "category": "team_management"
+  },
+  {
+    "question": "How do I connect a GitHub integration?",
+    "ground_truth_answer": "Go to Settings > Integrations, click Connect next to GitHub, authorize via OAuth, and the integration status changes to Connected within 30 seconds.",
+    "expected_sources": ["integrations_and_webhooks.md"],
+    "category": "integrations"
+  },
+  {
+    "question": "What happens if a webhook delivery fails?",
+    "ground_truth_answer": "CloudScale retries failed webhook deliveries with exponential backoff: 5s, 30s, 2m, 10m, 1h. After 5 failed attempts, the webhook is marked failed and you receive an email alert.",
+    "expected_sources": ["integrations_and_webhooks.md"],
+    "category": "integrations"
+  },
+  {
+    "question": "How long are audit logs retained on the Pro plan?",
+    "ground_truth_answer": "Audit logs are retained for 90 days on the Pro plan.",
+    "expected_sources": ["team_management_permissions.md"],
+    "category": "team_management"
+  },
+  {
+    "question": "What is the maximum file upload size for documents?",
+    "ground_truth_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+    "expected_sources": [],
+    "category": "out_of_scope"
+  },
+  {
+    "question": "What is the capital of France?",
+    "ground_truth_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+    "expected_sources": [],
+    "category": "out_of_scope"
+  },
+  {
+    "question": "Can I deploy CloudScale on an on-premise Kubernetes cluster?",
+    "ground_truth_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+    "expected_sources": [],
+    "category": "out_of_scope"
+  },
+  {
+    "question": "How do I transfer workspace ownership?",
+    "ground_truth_answer": "Both the current and new Owner must have 2FA enabled. Go to Settings > Workspace > Transfer Ownership, enter the new Owner's email, confirm with your password. The new Owner must accept via email within 24 hours.",
+    "expected_sources": ["team_management_permissions.md"],
+    "category": "team_management"
+  }
+]

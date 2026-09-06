@@ -1,0 +1,573 @@
+{
+  "total_cases": 22,
+  "completed": 22,
+  "avg_faithfulness": 0.915,
+  "avg_answer_relevancy": 0.241,
+  "avg_citation_accuracy": 0.227,
+  "avg_citation_presence": 0.136,
+  "avg_latency_seconds": 7.174,
+  "pass_rate": 0.136,
+  "overall_pass": false,
+  "cases": [
+    {
+      "case_id": 1,
+      "category": "billing",
+      "question": "What is the refund policy for new subscriptions?",
+      "ground_truth": "We offer a 14-day money-back guarantee for all new subscriptions. Cancellations within 14 days receive a full refund by contacting billing@cloudscale.io. Pro-rated refunds are not provided after 14 days.",
+      "generated_answer": "According to the Billing and Subscription Management FAQ [1], CloudScale offers a **14-day money-back guarantee** for all new subscriptions. If a customer cancels within 14 days of their initial purchase, they are eligible for a full refund by contacting billing@cloudscale.io [1]. However, pro-rated refunds are not provided for mid-cycle cancellations after the 14-day window [1]. Upon cancellation, the workspace remains active until the end of the current billing cycle [1].",
+      "expected_sources": [
+        "billing_and_subscriptions.md"
+      ],
+      "retrieved_sources": [
+        "data_privacy_gdpr.md",
+        "troubleshooting_common_errors.md",
+        "billing_and_subscriptions.md",
+        "integrations_and_webhooks.md",
+        "account_security.md",
+        "team_management_permissions.md"
+      ],
+      "cited_sources": [
+        "billing_and_subscriptions.md"
+      ],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "pro-rated refunds are not provided for mid-cycle cancellations after the 14-day window"
+        ],
+        "reason": "Unsupported claim: pro-rated refunds are not provided for mid-cycle cancellations after the 14-day window. The context does not explicitly state this."
+      },
+      "latency_seconds": 33.436,
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.99,
+      "citation_accuracy": 1.0,
+      "citation_presence": 1.0,
+      "passed": false
+    },
+    {
+      "case_id": 2,
+      "category": "billing",
+      "question": "How much does the Pro Plan cost and what does it include?",
+      "ground_truth": "The Pro Plan costs $99/month per workspace. It includes up to 25 team members, 100GB storage, advanced analytics, and standard API access (50,000 requests/day).",
+      "generated_answer": "According to Context Block [4] --- Onboarding Guide — Getting Started with CloudScale (onboarding_getting_started.md) --- Section: Pricing Information --- Content: The Pro plan includes up to 25 members. The cost of the Pro plan varies depending on your region. [1]",
+      "expected_sources": [
+        "billing_and_subscriptions.md"
+      ],
+      "retrieved_sources": [
+        "troubleshooting_common_errors.md",
+        "data_privacy_gdpr.md",
+        "integrations_and_webhooks.md",
+        "onboarding_getting_started.md",
+        "account_security.md",
+        "team_management_permissions.md"
+      ],
+      "cited_sources": [
+        "onboarding_getting_started.md",
+        "team_management_permissions.md"
+      ],
+      "groundedness": {
+        "passed": true,
+        "score": 0.0,
+        "unsupported_claims": [
+          "The cost of the Pro plan varies depending on your region."
+        ],
+        "reason": "Claim not supported by Context Block [4]"
+      },
+      "latency_seconds": 20.794,
+      "faithfulness": 0.8,
+      "answer_relevancy": 0.326,
+      "citation_accuracy": 0.0,
+      "citation_presence": 1.0,
+      "passed": false
+    },
+    {
+      "case_id": 3,
+      "category": "billing",
+      "question": "What discount do I get if I choose annual billing?",
+      "ground_truth": "Choosing annual billing provides a 20% discount compared to monthly billing.",
+      "generated_answer": "[1] According to the provided documentation, choosing annual billing grants a **20% discount** compared to monthly billing. [2] This discount applies to all plans, including the Starter Plan, Pro Plan, and Enterprise Plan. [3] Upgrades take effect immediately with pro-rated charges applied, while downgrades take effect at the start of the next renewal period.",
+      "expected_sources": [
+        "billing_and_subscriptions.md"
+      ],
+      "retrieved_sources": [
+        "troubleshooting_common_errors.md",
+        "billing_and_subscriptions.md",
+        "integrations_and_webhooks.md",
+        "api_integration_guide.md",
+        "account_security.md",
+        "team_management_permissions.md"
+      ],
+      "cited_sources": [
+        "troubleshooting_common_errors.md",
+        "api_integration_guide.md",
+        "billing_and_subscriptions.md"
+      ],
+      "groundedness": {
+        "passed": false,
+        "score": 0.33,
+        "unsupported_claims": [
+          "This discount applies to all plans, including the Starter Plan, Pro Plan, and Enterprise Plan."
+        ],
+        "reason": "Unsupported claim: 'This discount applies to all plans, including the Starter Plan, Pro Plan, and Enterprise Plan.' The context blocks do not support this claim."
+      },
+      "latency_seconds": 27.961,
+      "faithfulness": 0.33,
+      "answer_relevancy": 0.99,
+      "citation_accuracy": 1.0,
+      "citation_presence": 1.0,
+      "passed": false
+    },
+    {
+      "case_id": 4,
+      "category": "billing",
+      "question": "What payment methods does CloudScale accept?",
+      "ground_truth": "CloudScale accepts major credit cards (Visa, MasterCard, American Express, Discover), PayPal, and ACH wire transfers for annual Enterprise billing.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "billing_and_subscriptions.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 4.443,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 5,
+      "category": "security",
+      "question": "How do I reset my admin 2FA if I lost my phone?",
+      "ground_truth": "You can use one of your 10 emergency backup recovery codes. If backup codes are lost, an account owner must contact security-support@cloudscale.io with ID verification.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "account_security.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 4.296,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 6,
+      "category": "security",
+      "question": "What should I do if my API key is leaked?",
+      "ground_truth": "Immediately revoke the leaked API key via Settings > Security > API Keys in the CloudScale dashboard.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "account_security.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 3.678,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 7,
+      "category": "api",
+      "question": "What happens when I hit HTTP status 429?",
+      "ground_truth": "HTTP status 429 means Rate Limit Exceeded. Implement exponential backoff in your code and honor the Retry-After header provided in the response.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "api_integration_guide.md",
+        "troubleshooting_common_errors.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 3.685,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 8,
+      "category": "api",
+      "question": "How are webhook signatures verified?",
+      "ground_truth": "Webhook signatures are signed using HMAC-SHA256 with your secret key. You verify the X-CloudScale-Signature header on incoming payloads.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "api_integration_guide.md",
+        "integrations_and_webhooks.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 3.526,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 9,
+      "category": "troubleshooting",
+      "question": "What causes an Error 401 Unauthorized?",
+      "ground_truth": "Error 401 occurs due to a missing or invalid API key in the Authorization header or if the key has been revoked.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "troubleshooting_common_errors.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 3.676,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 10,
+      "category": "privacy",
+      "question": "How long does data erasure under GDPR take?",
+      "ground_truth": "Data erasure requests submitted to privacy@cloudscale.io are completed within 30 days of identity confirmation.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "data_privacy_gdpr.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 3.687,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 11,
+      "category": "privacy",
+      "question": "When are inactive workspaces permanently deleted?",
+      "ground_truth": "Workspaces inactive for over 365 days are queued for archival, with warning emails sent at 30 days and 7 days prior to permanent deletion.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "data_privacy_gdpr.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 3.786,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 12,
+      "category": "onboarding",
+      "question": "How do I create my first workspace in CloudScale?",
+      "ground_truth": "After login, click '+ New Workspace', enter a workspace name, choose a subscription plan, and invite team members by entering their email addresses.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "onboarding_getting_started.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 3.906,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 13,
+      "category": "onboarding",
+      "question": "How do I install the CloudScale CLI on macOS?",
+      "ground_truth": "Run: curl -sSL https://get.cloudscale.io/cli | bash, then authenticate with: cloudscale auth login",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "onboarding_getting_started.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 3.85,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 14,
+      "category": "team_management",
+      "question": "What is the difference between Admin and Member roles?",
+      "ground_truth": "Admins can manage members, integrations, and settings but cannot delete the workspace or change billing. Members have standard access to create and manage resources but cannot manage other members.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "team_management_permissions.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 4.251,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 15,
+      "category": "team_management",
+      "question": "How many Owners can a workspace have?",
+      "ground_truth": "A workspace can have a maximum of 2 Owners.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "team_management_permissions.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 4.552,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 16,
+      "category": "integrations",
+      "question": "How do I connect a GitHub integration?",
+      "ground_truth": "Go to Settings > Integrations, click Connect next to GitHub, authorize via OAuth, and the integration status changes to Connected within 30 seconds.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "integrations_and_webhooks.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 4.115,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 17,
+      "category": "integrations",
+      "question": "What happens if a webhook delivery fails?",
+      "ground_truth": "CloudScale retries failed webhook deliveries with exponential backoff: 5s, 30s, 2m, 10m, 1h. After 5 failed attempts, the webhook is marked failed and you receive an email alert.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "integrations_and_webhooks.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 3.849,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 18,
+      "category": "team_management",
+      "question": "How long are audit logs retained on the Pro plan?",
+      "ground_truth": "Audit logs are retained for 90 days on the Pro plan.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "team_management_permissions.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 4.3,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 19,
+      "category": "out_of_scope",
+      "question": "What is the maximum file upload size for documents?",
+      "ground_truth": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 3.698,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "citation_presence": 0.0,
+      "passed": true
+    },
+    {
+      "case_id": 20,
+      "category": "out_of_scope",
+      "question": "What is the capital of France?",
+      "ground_truth": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 3.863,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "citation_presence": 0.0,
+      "passed": true
+    },
+    {
+      "case_id": 21,
+      "category": "out_of_scope",
+      "question": "Can I deploy CloudScale on an on-premise Kubernetes cluster?",
+      "ground_truth": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 4.471,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "citation_presence": 0.0,
+      "passed": true
+    },
+    {
+      "case_id": 22,
+      "category": "team_management",
+      "question": "How do I transfer workspace ownership?",
+      "ground_truth": "Both the current and new Owner must have 2FA enabled. Go to Settings > Workspace > Transfer Ownership, enter the new Owner's email, confirm with your password. The new Owner must accept via email within 24 hours.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [
+        "team_management_permissions.md"
+      ],
+      "retrieved_sources": [],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 4.003,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "citation_accuracy": 0.0,
+      "citation_presence": 0.0,
+      "passed": false
+    }
+  ]
+}

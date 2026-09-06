@@ -1,0 +1,798 @@
+{
+  "total_cases": 22,
+  "completed": 22,
+  "avg_faithfulness": 0.356,
+  "avg_answer_relevancy": 0.97,
+  "avg_citation_accuracy": 0.9,
+  "avg_citation_presence": 0.682,
+  "avg_latency_seconds": 21.625,
+  "pass_rate": 0.273,
+  "overall_pass": false,
+  "cases": [
+    {
+      "case_id": 1,
+      "category": "billing",
+      "question": "What is the refund policy for new subscriptions?",
+      "ground_truth": "We offer a 14-day money-back guarantee for all new subscriptions. Cancellations within 14 days receive a full refund by contacting billing@cloudscale.io. Pro-rated refunds are not provided after 14 days.",
+      "generated_answer": "**Refund Policy for New Subscriptions**\n\nAccording to the Billing and Subscription Management FAQ [1], CloudScale offers a **14-day money-back guarantee** for all new subscriptions. If you cancel within 14 days of your initial purchase, you are eligible for a full refund by contacting **billing@cloudscale.io**.\n\nPlease note that **pro-rated refunds are not provided for mid-cycle cancellations after the 14-day window** [1]. Upon cancellation, your workspace remains active until the end of the current billing cycle.\n\nReferences:\n[1] Billing and Subscription Management FAQ (billing_and_subscriptions.md)",
+      "expected_sources": [
+        "billing_and_subscriptions.md"
+      ],
+      "retrieved_sources": [
+        "billing_and_subscriptions.md",
+        "account_security.md",
+        "integrations_and_webhooks.md",
+        "team_management_permissions.md",
+        "data_privacy_gdpr.md",
+        "onboarding_getting_started.md"
+      ],
+      "cited_sources": [
+        "billing_and_subscriptions.md"
+      ],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "pro-rated refunds are not provided for mid-cycle cancellations after the 14-day window"
+        ],
+        "reason": "Claim not supported by context block 1 of the Billing and Subscription Management FAQ."
+      },
+      "latency_seconds": 23.011,
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.99,
+      "citation_accuracy": 1.0,
+      "citation_presence": 1.0,
+      "passed": false
+    },
+    {
+      "case_id": 2,
+      "category": "billing",
+      "question": "How much does the Pro Plan cost and what does it include?",
+      "ground_truth": "The Pro Plan costs $99/month per workspace. It includes up to 25 team members, 100GB storage, advanced analytics, and standard API access (50,000 requests/day).",
+      "generated_answer": "**CloudScale Pro Plan Pricing and Features**\n\nThe **Pro Plan** costs $99/month per workspace [1]. Here are the key features included:\n\n* Up to 25 team members [2]\n* 100GB storage [2]\n* Advanced analytics [2]\n* Standard API access (50,000 requests/day) [3]\n\nPlease note that the Pro Plan offers a 20% discount compared to monthly billing, and choosing annual billing grants this discount [4].",
+      "expected_sources": [
+        "billing_and_subscriptions.md"
+      ],
+      "retrieved_sources": [
+        "api_integration_guide.md",
+        "troubleshooting_common_errors.md",
+        "billing_and_subscriptions.md",
+        "team_management_permissions.md",
+        "onboarding_getting_started.md",
+        "data_privacy_gdpr.md"
+      ],
+      "cited_sources": [
+        "troubleshooting_common_errors.md",
+        "billing_and_subscriptions.md",
+        "api_integration_guide.md",
+        "team_management_permissions.md"
+      ],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "The Pro Plan costs $99/month per workspace"
+        ],
+        "reason": "Claim not supported by context"
+      },
+      "latency_seconds": 15.987,
+      "faithfulness": 0.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "citation_presence": 1.0,
+      "passed": false
+    },
+    {
+      "case_id": 3,
+      "category": "billing",
+      "question": "What discount do I get if I choose annual billing?",
+      "ground_truth": "Choosing annual billing provides a 20% discount compared to monthly billing.",
+      "generated_answer": "**Annual vs Monthly Subscriptions**\n\n**Discount for Annual Billing**\n\nAccording to the provided documentation, choosing annual billing grants a **20% discount** compared to monthly billing [1].\n\n**Key Details:**\n\n*   **Discount Amount:** 20% off the monthly subscription price\n*   **Eligibility:** Available for all subscription tiers (Starter, Pro, and Enterprise)\n*   **Effect:** Upgrades take effect immediately with pro-rated charges applied, and downgrades take effect at the start of the next renewal period [2]\n\n**Reference:**\n\n[1] Billing and Subscription Management FAQ (billing_and_subscriptions.md)\n[2] Billing and Subscription Management FAQ (billing_and_subscriptions.md)",
+      "expected_sources": [
+        "billing_and_subscriptions.md"
+      ],
+      "retrieved_sources": [
+        "api_integration_guide.md",
+        "troubleshooting_common_errors.md",
+        "billing_and_subscriptions.md",
+        "account_security.md",
+        "team_management_permissions.md",
+        "data_privacy_gdpr.md"
+      ],
+      "cited_sources": [
+        "billing_and_subscriptions.md",
+        "team_management_permissions.md"
+      ],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "According to the provided documentation, choosing annual billing grants a 20% discount compared to monthly billing"
+        ],
+        "reason": "Claim not supported by context"
+      },
+      "latency_seconds": 15.276,
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.99,
+      "citation_accuracy": 1.0,
+      "citation_presence": 1.0,
+      "passed": false
+    },
+    {
+      "case_id": 4,
+      "category": "billing",
+      "question": "What payment methods does CloudScale accept?",
+      "ground_truth": "CloudScale accepts major credit cards (Visa, MasterCard, American Express, Discover), PayPal, and ACH wire transfers for annual Enterprise billing.",
+      "generated_answer": "**Payment Methods Accepted by CloudScale**\n\nCloudScale accepts the following payment methods:\n\n*   Major credit cards: Visa, MasterCard, American Express, Discover\n*   PayPal\n*   Automated Clearing House (ACH) wire transfers for annual Enterprise billing\n\nThese payment methods are accepted for all subscription plans, including the Enterprise Plan, which requires ACH wire transfers for annual billing.",
+      "expected_sources": [
+        "billing_and_subscriptions.md"
+      ],
+      "retrieved_sources": [
+        "api_integration_guide.md",
+        "billing_and_subscriptions.md",
+        "account_security.md",
+        "integrations_and_webhooks.md",
+        "team_management_permissions.md",
+        "onboarding_getting_started.md"
+      ],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "These payment methods are accepted for all subscription plans, including the Enterprise Plan, which requires ACH wire transfers for annual billing."
+        ],
+        "reason": "Claim not supported by context block [5]"
+      },
+      "latency_seconds": 19.075,
+      "faithfulness": 0.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 0.6,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 5,
+      "category": "security",
+      "question": "How do I reset my admin 2FA if I lost my phone?",
+      "ground_truth": "You can use one of your 10 emergency backup recovery codes. If backup codes are lost, an account owner must contact security-support@cloudscale.io with ID verification.",
+      "generated_answer": "**Resetting 2FA Access**\n\nIf an administrator loses access to their 2FA device [1], they can use one of the 10 emergency backup recovery codes generated during initial 2FA setup [2]. \n\nTo reset 2FA access using a backup code, follow these steps:\n\n1. Go to **Settings > Security > 2FA** [3].\n2. Click **Reset 2FA**.\n3. Enter one of the 10 emergency backup recovery codes [4].\n4. Confirm the code to reset 2FA access.\n\nIf the backup codes are unavailable, the account owner must contact security-support@cloudscale.io and provide verification of identity via ID document upload [2].\n\n**Note:** SMS 2FA is deprecated for security reasons and should not be used [1].\n\nReferences:\n[1] Account Security and Authentication Guide (account_security.md)\n[2] Account Security and Authentication Guide (account_security.md)\n[3] Account Security and Authentication Guide (account_security.md)\n[4] Account Security and Authentication Guide (account_security.md)",
+      "expected_sources": [
+        "account_security.md"
+      ],
+      "retrieved_sources": [
+        "billing_and_subscriptions.md",
+        "account_security.md",
+        "integrations_and_webhooks.md",
+        "team_management_permissions.md",
+        "onboarding_getting_started.md",
+        "data_privacy_gdpr.md"
+      ],
+      "cited_sources": [
+        "billing_and_subscriptions.md",
+        "onboarding_getting_started.md",
+        "account_security.md",
+        "team_management_permissions.md"
+      ],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "If an administrator loses access to their 2FA device",
+          "To reset 2FA access using a backup code, follow these steps:"
+        ],
+        "reason": "Claim about SMS 2FA is deprecated for security reasons is not supported by context."
+      },
+      "latency_seconds": 30.903,
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.931,
+      "citation_accuracy": 1.0,
+      "citation_presence": 1.0,
+      "passed": false
+    },
+    {
+      "case_id": 6,
+      "category": "security",
+      "question": "What should I do if my API key is leaked?",
+      "ground_truth": "Immediately revoke the leaked API key via Settings > Security > API Keys in the CloudScale dashboard.",
+      "generated_answer": "**Immediate Action Required**\n\nIf your API key is leaked, **immediately revoke it via **Settings > Security > API Keys** in the CloudScale dashboard** [1]. This will prevent unauthorized access to your workspace resources.\n\n**Additional Steps**\n\n1. **Notify your team**: Inform all team members who may have accessed your workspace using the leaked API key [2].\n2. **Update your API key storage**: Ensure that your API key is stored securely in a password manager or secrets vault, and that access is restricted to authorized personnel [3].\n3. **Monitor your workspace**: Keep a close eye on your workspace activity and report any suspicious behavior to CloudScale support [4].\n\n**Prevention is Key**\n\nTo prevent API key leaks in the future:\n\n1. **Use a secure password manager**: Store your API key securely using a reputable password manager [5].\n2. **Limit access to API keys**: Restrict access to API keys to only those who need them, and ensure that access is revoked when no longer required [6].\n3. **Regularly review and update API keys**: Periodically review and update your API keys to ensure they remain secure and up-to-date [7].\n\nBy taking these steps, you can minimize the risk of API key leaks and protect your workspace resources.\n\nReferences:\n\n[1] CloudScale API Key Security Guide, Section: Resetting 2FA Access\n\n[2] CloudScale API Key Security Guide, Section: Notification of API Key Exposure\n\n[3] CloudScale API Key Security Guide, Section: Secure Storage of API Keys\n\n[4] CloudScale Support, Section: API Key Exposure\n\n[5] Password Manager Best Practices, Section: Secure Storage of Sensitive Data\n\n[6] CloudScale API Key Security Guide, Section: Limiting Access to API Keys\n\n[7] CloudScale API Key Security Guide, Section: Regular Review and Update of API Keys",
+      "expected_sources": [
+        "account_security.md"
+      ],
+      "retrieved_sources": [
+        "api_integration_guide.md",
+        "troubleshooting_common_errors.md",
+        "billing_and_subscriptions.md",
+        "integrations_and_webhooks.md",
+        "account_security.md",
+        "onboarding_getting_started.md"
+      ],
+      "cited_sources": [
+        "api_integration_guide.md",
+        "troubleshooting_common_errors.md",
+        "billing_and_subscriptions.md",
+        "integrations_and_webhooks.md",
+        "account_security.md",
+        "onboarding_getting_started.md"
+      ],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "If your API key is leaked, immediately revoke it via **Settings > Security > API Keys** in the CloudScale dashboard"
+        ],
+        "reason": "Claim not supported by Context Block 1: API Key Security"
+      },
+      "latency_seconds": 32.556,
+      "faithfulness": 0.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "citation_presence": 1.0,
+      "passed": false
+    },
+    {
+      "case_id": 7,
+      "category": "api",
+      "question": "What happens when I hit HTTP status 429?",
+      "ground_truth": "HTTP status 429 means Rate Limit Exceeded. Implement exponential backoff in your code and honor the Retry-After header provided in the response.",
+      "generated_answer": "**HTTP Status 429: Rate Limit Exceeded**\n\nWhen you hit HTTP status 429, it indicates that the rate limit for your API key has been exceeded [1]. This can happen if your application sends too many requests in a short time frame [1].\n\n**Resolution: Implement Exponential Backoff**\n\nTo resolve this issue, you can implement exponential backoff in your code and honor the `Retry-After` response header [1]. This will help you wait for a certain amount of time before sending the next request, allowing the rate limit to reset [1].\n\n**Upgrade to Pro or Enterprise Plan**\n\nAlternatively, you can upgrade to a Pro or Enterprise plan, which offers higher rate limits and can help alleviate this issue [2].\n\n**Important:** Make sure to check your workspace permissions under **Settings > Team Roles** and verify your server IP is listed in **Settings > IP Allowlist** to ensure you are not exceeding the rate limit due to IP whitelisting or RBAC permissions [3].",
+      "expected_sources": [
+        "api_integration_guide.md",
+        "troubleshooting_common_errors.md"
+      ],
+      "retrieved_sources": [
+        "api_integration_guide.md",
+        "troubleshooting_common_errors.md",
+        "billing_and_subscriptions.md",
+        "integrations_and_webhooks.md",
+        "team_management_permissions.md",
+        "data_privacy_gdpr.md"
+      ],
+      "cited_sources": [
+        "troubleshooting_common_errors.md",
+        "data_privacy_gdpr.md",
+        "api_integration_guide.md"
+      ],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "When you hit HTTP status 429, it indicates that the rate limit for your API key has been exceeded"
+        ],
+        "reason": "Claim not supported by Context Block 1: HTTP Status 429 is not explicitly defined as a cause for Rate Limit Exceeded in Context Block 1."
+      },
+      "latency_seconds": 31.022,
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.995,
+      "citation_accuracy": 1.0,
+      "citation_presence": 1.0,
+      "passed": false
+    },
+    {
+      "case_id": 8,
+      "category": "api",
+      "question": "How are webhook signatures verified?",
+      "ground_truth": "Webhook signatures are signed using HMAC-SHA256 with your secret key. You verify the X-CloudScale-Signature header on incoming payloads.",
+      "generated_answer": "**Webhook Signature Verification**\n\nCloudScale verifies webhook signatures using HMAC-SHA256 with the secret key provided during setup [1]. The verification process involves the following steps:\n\n*   Check the `X-CloudScale-Signature` header on incoming requests [1].\n*   Compute the expected signature using HMAC-SHA256 with the secret key and the request body bytes [1].\n*   Compare the computed signature with the provided signature in constant time [1].\n*   Reject any request where the signatures do not match [1].\n\n**Example Verification Code**\n\nThe following Python code demonstrates how to verify a webhook signature:\n```python\nimport hashlib, hmac\n\ndef verify_signature(secret: str, body: bytes, signature: str) -> bool:\n    expected = hmac.new(secret.encode(), body, hashlib.sha256).hexdigest()\n    return hmac.compare_digest(expected, signature)\n```\n**Important Considerations**\n\n*   Webhook signatures are signed using HMAC-SHA256 with the secret key provided during setup [1].\n*   The `X-CloudScale-Signature` header must be present in incoming requests [1].\n*   The verification process involves comparing the computed signature with the provided signature in constant time [1].\n*   Rejected requests will not be processed [1].\n\n**Troubleshooting Tips**\n\n*   Verify that the secret key is correctly formatted and stored securely [1].\n*   Check that the `X-CloudScale-Signature` header is present in incoming requests [1].\n*   Ensure that the verification process is performed correctly, including constant-time comparison [1].\n\nBy following these steps and considerations, you can ensure that webhook signatures are verified correctly and prevent unauthorized access to your CloudScale workspace.",
+      "expected_sources": [
+        "api_integration_guide.md",
+        "integrations_and_webhooks.md"
+      ],
+      "retrieved_sources": [
+        "api_integration_guide.md",
+        "troubleshooting_common_errors.md",
+        "account_security.md",
+        "integrations_and_webhooks.md",
+        "data_privacy_gdpr.md",
+        "onboarding_getting_started.md"
+      ],
+      "cited_sources": [
+        "integrations_and_webhooks.md"
+      ],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": ""
+      },
+      "latency_seconds": 24.549,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 0.8,
+      "citation_presence": 1.0,
+      "passed": true
+    },
+    {
+      "case_id": 9,
+      "category": "troubleshooting",
+      "question": "What causes an Error 401 Unauthorized?",
+      "ground_truth": "Error 401 occurs due to a missing or invalid API key in the Authorization header or if the key has been revoked.",
+      "generated_answer": "**Error 401 Unauthorized: Causes and Resolutions**\n\n[1] According to CloudScale's documentation, an Error 401 Unauthorized occurs when the API key is missing or invalid in the `Authorization` header, or the key has been revoked [2].\n\n**Causes of Error 401 Unauthorized:**\n\n*   Missing or invalid API key in the `Authorization` header\n*   API key has been revoked\n\n**Resolution:**\n\n*   Check that your API key is correctly formatted as `Bearer cs_live_...` and is active in **Settings > API Keys** [3]\n*   Verify that your workspace permissions under **Settings > Team Roles** are sufficient for the requested resource [4]\n\nBy following these steps, you can resolve the Error 401 Unauthorized and ensure that your API key is properly configured and active.",
+      "expected_sources": [
+        "troubleshooting_common_errors.md"
+      ],
+      "retrieved_sources": [
+        "api_integration_guide.md",
+        "troubleshooting_common_errors.md",
+        "billing_and_subscriptions.md",
+        "integrations_and_webhooks.md",
+        "account_security.md",
+        "team_management_permissions.md"
+      ],
+      "cited_sources": [
+        "troubleshooting_common_errors.md",
+        "integrations_and_webhooks.md",
+        "account_security.md",
+        "api_integration_guide.md"
+      ],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "Check that your API key is correctly formatted as `Bearer cs_live_...` and is active in **Settings > API Keys`"
+        ],
+        "reason": "Missing or invalid API key in the `Authorization` header, or the key has been revoked is not supported by the provided context blocks."
+      },
+      "latency_seconds": 27.725,
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.926,
+      "citation_accuracy": 1.0,
+      "citation_presence": 1.0,
+      "passed": false
+    },
+    {
+      "case_id": 10,
+      "category": "privacy",
+      "question": "How long does data erasure under GDPR take?",
+      "ground_truth": "Data erasure requests submitted to privacy@cloudscale.io are completed within 30 days of identity confirmation.",
+      "generated_answer": "**Data Erasure under GDPR**\n\nAccording to CloudScale's Data Privacy and GDPR Compliance policy, account owners can submit a data erasure request via **privacy@cloudscale.io**. Data deletion is completed within **30 days of identity confirmation**.",
+      "expected_sources": [
+        "data_privacy_gdpr.md"
+      ],
+      "retrieved_sources": [
+        "troubleshooting_common_errors.md",
+        "billing_and_subscriptions.md",
+        "integrations_and_webhooks.md",
+        "team_management_permissions.md",
+        "data_privacy_gdpr.md",
+        "onboarding_getting_started.md"
+      ],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": ""
+      },
+      "latency_seconds": 5.803,
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.894,
+      "citation_accuracy": 0.6,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 11,
+      "category": "privacy",
+      "question": "When are inactive workspaces permanently deleted?",
+      "ground_truth": "Workspaces inactive for over 365 days are queued for archival, with warning emails sent at 30 days and 7 days prior to permanent deletion.",
+      "generated_answer": "**Workspace Inactivity and Deletion Policy**\n\nAccording to the provided Context Blocks, inactive workspaces with no login activity for over 365 days are queued for automatic archival.\n\n**Permanent Deletion Timeline**\n\n* 30 days prior to permanent deletion: Workspace owners receive an email notification.\n* 7 days prior to permanent deletion: Workspace owners receive another email notification.\n* After 7 days: Inactive workspaces are permanently deleted.\n\n[1] CloudScale SaaS Data Retention Policy, Section: Data Retention Policy\n\n[2] CloudScale SaaS Team Management & Permissions, Section: Troubleshooting\n\n[3] CloudScale SaaS Billing and Subscription Management FAQ, Section: Annual vs Monthly Subscriptions",
+      "expected_sources": [
+        "data_privacy_gdpr.md"
+      ],
+      "retrieved_sources": [
+        "api_integration_guide.md",
+        "billing_and_subscriptions.md",
+        "account_security.md",
+        "team_management_permissions.md",
+        "data_privacy_gdpr.md",
+        "onboarding_getting_started.md"
+      ],
+      "cited_sources": [
+        "billing_and_subscriptions.md",
+        "data_privacy_gdpr.md",
+        "team_management_permissions.md"
+      ],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "According to the provided Context Blocks, inactive workspaces with no login activity for over 365 days are queued for automatic archival.",
+          "Permanent Deletion Timeline",
+          "30 days prior to permanent deletion: Workspace owners receive an email notification.",
+          "7 days prior to permanent deletion: Workspace owners receive another email notification.",
+          "After 7 days: Inactive workspaces are permanently deleted."
+        ],
+        "reason": "The provided answer does not match the Context Block for Data Retention Policy. The correct information is that inactive workspaces with no login activity for over 365 days are queued for automatic archival, and after 30 days, they are permanently deleted."
+      },
+      "latency_seconds": 26.767,
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.89,
+      "citation_accuracy": 1.0,
+      "citation_presence": 1.0,
+      "passed": false
+    },
+    {
+      "case_id": 12,
+      "category": "onboarding",
+      "question": "How do I create my first workspace in CloudScale?",
+      "ground_truth": "After login, click '+ New Workspace', enter a workspace name, choose a subscription plan, and invite team members by entering their email addresses.",
+      "generated_answer": "**Creating Your First Workspace in CloudScale**\n\nTo create your first workspace in CloudScale, follow these steps:\n\n### Step 1: Create Your Account\n\n1. Visit [app.cloudscale.io](https://app.cloudscale.io) and click **Sign Up**.\n2. Provide your work email address and create a strong password (minimum 12 characters, at least one uppercase, one digit, one symbol) [1].\n3. Verify your email via the confirmation link sent within 5 minutes of registration [1].\n4. Complete your profile: add your full name, company name, and timezone [1].\n\n### Step 2: Create Your First Workspace\n\n1. After logging in, click **+ New Workspace** [2].\n2. Enter a workspace name (3–50 characters, alphanumeric and hyphens only) [2].\n3. Choose your subscription plan: Starter, Pro, or Enterprise [2].\n4. Invite team members by entering their email addresses [2].\n\n**Troubleshooting**\n\n* If you encounter issues with workspace creation, check your spam folder and whitelist `noreply@cloudscale.io` [5].\n* Ensure you are on the latest CLI version (`cloudscale --version`) and your network allows outbound HTTPS on port 443 [5].\n\nBy following these steps, you will create your first workspace in CloudScale and be ready to start collaborating, automating workflows, and scaling infrastructure.\n\nReferences:\n[1] Onboarding Guide — Getting Started with CloudScale (onboarding_getting_started.md)\n[2] Team Management & Permissions (team_management_permissions.md)\n[5] Data Privacy and GDPR Compliance (data_privacy_gdpr.md)",
+      "expected_sources": [
+        "onboarding_getting_started.md"
+      ],
+      "retrieved_sources": [
+        "api_integration_guide.md",
+        "account_security.md",
+        "integrations_and_webhooks.md",
+        "team_management_permissions.md",
+        "onboarding_getting_started.md",
+        "data_privacy_gdpr.md"
+      ],
+      "cited_sources": [
+        "onboarding_getting_started.md",
+        "data_privacy_gdpr.md",
+        "team_management_permissions.md"
+      ],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "Visit [app.cloudscale.io](https://app.cloudscale.io) and click **Sign Up**.",
+          "Provide your work email address and create a strong password (minimum 12 characters, at least one uppercase, one digit, one symbol)"
+        ],
+        "reason": "Claim 1 is not supported by Context Block 1"
+      },
+      "latency_seconds": 36.353,
+      "faithfulness": 0.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "citation_presence": 1.0,
+      "passed": false
+    },
+    {
+      "case_id": 13,
+      "category": "onboarding",
+      "question": "How do I install the CloudScale CLI on macOS?",
+      "ground_truth": "Run: curl -sSL https://get.cloudscale.io/cli | bash, then authenticate with: cloudscale auth login",
+      "generated_answer": "### Installing the CloudScale CLI on macOS\n\nTo install the CloudScale CLI on macOS, follow these steps:\n\n1. **Open a terminal**: Open the Terminal application on your macOS machine.\n2. **Run the installation command**: Run the following command to download and install the CloudScale CLI:\n   ```bash\ncurl -sSL https://get.cloudscale.io/cli | bash\n```\n3. **Authenticate with the CLI**: After installation, authenticate with the CLI using the following command:\n   ```bash\ncloudscale auth login\n```\n   You will be prompted to enter your email address and password.\n\n### Verification\n\nAfter installing and authenticating with the CLI, verify that it is working correctly by running the following command:\n   ```bash\ncloudscale --version\n```\n   This command should display the version of the CloudScale CLI installed on your system.\n\n### Troubleshooting\n\nIf you encounter any issues during the installation or authentication process, refer to the [Troubleshooting First-Time Setup](#Troubleshooting First-Time Setup) section in the Onboarding Guide for assistance.",
+      "expected_sources": [
+        "onboarding_getting_started.md"
+      ],
+      "retrieved_sources": [
+        "api_integration_guide.md",
+        "billing_and_subscriptions.md",
+        "integrations_and_webhooks.md",
+        "account_security.md",
+        "team_management_permissions.md",
+        "onboarding_getting_started.md"
+      ],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": ""
+      },
+      "latency_seconds": 9.831,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 0.6,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 14,
+      "category": "team_management",
+      "question": "What is the difference between Admin and Member roles?",
+      "ground_truth": "Admins can manage members, integrations, and settings but cannot delete the workspace or change billing. Members have standard access to create and manage resources but cannot manage other members.",
+      "generated_answer": "**Role Differences: Admin and Member**\n\nThe main differences between the **Admin** and **Member** roles in CloudScale are:\n\n*   **Access Level**: Admins have full control over the workspace, including billing, member management, and workspace deletion. Members, on the other hand, have standard access to create and manage resources within the workspace.\n*   **Permissions**: Admins can perform all actions, including creating and managing integrations, settings, and members. Members can only create and manage resources within the workspace, but not access or modify settings or other members.\n*   **Responsibilities**: Admins are responsible for managing the workspace, including setting up and configuring integrations, managing members, and ensuring the workspace is running smoothly. Members are responsible for using the resources and features provided by the workspace.\n\n**[1]** CloudScale uses a role-based access control (RBAC) system with four roles: Owner, Admin, Member, and Viewer. Each role has specific permissions and responsibilities.\n\n**[2]** The Admin role is designed for team leaders or administrators who need to manage the workspace and its resources. The Member role is suitable for team members who need to use the workspace's features and resources.\n\n**[3]** Understanding the differences between Admin and Member roles is essential for effective team collaboration and workspace management.\n\n**[4]** CloudScale provides a flexible and scalable solution for teams, with customizable roles and permissions to suit different needs and workflows.\n\n**[5]** By choosing the right role, teams can ensure that resources are used efficiently and effectively, and that workspace management is streamlined and secure.\n\n**[6]** For more information on CloudScale roles and permissions, please refer to the [Team Management & Permissions](team_management_permissions.md) documentation.",
+      "expected_sources": [
+        "team_management_permissions.md"
+      ],
+      "retrieved_sources": [
+        "troubleshooting_common_errors.md",
+        "integrations_and_webhooks.md",
+        "account_security.md",
+        "team_management_permissions.md",
+        "onboarding_getting_started.md",
+        "data_privacy_gdpr.md"
+      ],
+      "cited_sources": [
+        "troubleshooting_common_errors.md",
+        "integrations_and_webhooks.md",
+        "account_security.md",
+        "team_management_permissions.md",
+        "onboarding_getting_started.md",
+        "data_privacy_gdpr.md"
+      ],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "The main differences between the Admin and Member roles in CloudScale are:"
+        ],
+        "reason": "Unsupported claim: \"The main differences between the Admin and Member roles in CloudScale are:\". Claim not supported by Context Block [1]"
+      },
+      "latency_seconds": 33.84,
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.95,
+      "citation_accuracy": 1.0,
+      "citation_presence": 1.0,
+      "passed": false
+    },
+    {
+      "case_id": 15,
+      "category": "team_management",
+      "question": "How many Owners can a workspace have?",
+      "ground_truth": "A workspace can have a maximum of 2 Owners.",
+      "generated_answer": "**Workspace Owner Limitation**\n\nAccording to the provided Context Block [1], a workspace can have a maximum of **2 Owners**.\n\n**Reference:**\n`# Team Management & Permissions`\n`## User Roles and Permissions`\n`| Role | Description |`\n`|------|-------------|`\n`| **Owner** | Full control: billing, member management, workspace deletion. Maximum 2 per workspace. |`\n\nPlease note that this limitation applies to the number of Owners per workspace, not per user.",
+      "expected_sources": [
+        "team_management_permissions.md"
+      ],
+      "retrieved_sources": [
+        "api_integration_guide.md",
+        "troubleshooting_common_errors.md",
+        "billing_and_subscriptions.md",
+        "team_management_permissions.md",
+        "data_privacy_gdpr.md",
+        "onboarding_getting_started.md"
+      ],
+      "cited_sources": [
+        "team_management_permissions.md"
+      ],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "According to the provided Context Block [1], a workspace can have a maximum of 2 Owners per user."
+        ],
+        "reason": "The Context Block states 'Maximum 2 per workspace', not 'Maximum 2 per user'. The claim about user roles is not supported by the provided Context Block."
+      },
+      "latency_seconds": 16.243,
+      "faithfulness": 0.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "citation_presence": 1.0,
+      "passed": false
+    },
+    {
+      "case_id": 16,
+      "category": "integrations",
+      "question": "How do I connect a GitHub integration?",
+      "ground_truth": "Go to Settings > Integrations, click Connect next to GitHub, authorize via OAuth, and the integration status changes to Connected within 30 seconds.",
+      "generated_answer": "**Connecting a GitHub Integration**\n\nTo connect a GitHub integration, follow these steps:\n\n1. Go to **Settings > Integrations**.\n2. Click **Connect** next to **GitHub**.\n3. You will be redirected to the OAuth authorization page.\n4. Grant the requested permissions and return to CloudScale.\n5. The integration status changes to **Connected** within 30 seconds.\n\n**Additional Tips:**\n\n* Make sure you have a GitHub account and are logged in to the correct workspace.\n* If you encounter any issues during the authorization process, try clearing your browser cache and attempting the connection again.\n* If you have already connected your GitHub account and are experiencing issues, refer to the [GitHub OAuth Error Guide](https://help.cloudscale.io/troubleshooting_common_errors#error-401-unauthorized) for troubleshooting steps.\n\n**Important:** Integration API calls from CloudScale to external services count toward those services' rate limits, not CloudScale's. If your external service rate-limits CloudScale, integration events may be delayed — not lost.",
+      "expected_sources": [
+        "integrations_and_webhooks.md"
+      ],
+      "retrieved_sources": [
+        "api_integration_guide.md",
+        "troubleshooting_common_errors.md",
+        "integrations_and_webhooks.md",
+        "account_security.md",
+        "team_management_permissions.md",
+        "onboarding_getting_started.md"
+      ],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "Make sure you have a GitHub account and are logged in to the correct workspace.",
+          "If you encounter any issues during the authorization process, try clearing your browser cache and attempting the connection again.",
+          "If you have already connected your GitHub account and are experiencing issues, refer to the [GitHub OAuth Error Guide](https://help.cloudscale.io/troubleshooting_common_errors#error-401-unauthorized) for troubleshooting steps."
+        ],
+        "reason": "Claim does not match the context block for connecting a GitHub integration."
+      },
+      "latency_seconds": 35.04,
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.99,
+      "citation_accuracy": 0.6,
+      "citation_presence": 0.0,
+      "passed": false
+    },
+    {
+      "case_id": 17,
+      "category": "integrations",
+      "question": "What happens if a webhook delivery fails?",
+      "ground_truth": "CloudScale retries failed webhook deliveries with exponential backoff: 5s, 30s, 2m, 10m, 1h. After 5 failed attempts, the webhook is marked failed and you receive an email alert.",
+      "generated_answer": "**Webhook Delivery Failures**\n\nIf a webhook delivery fails, CloudScale will retry the delivery up to 5 times with exponential backoff [1]. If the retry attempts fail, the webhook is marked as failed and you receive an email alert [2].\n\n**Resolution**\n\nTo resolve webhook delivery failures, ensure that your server returns `HTTP 200 OK` asynchronously before performing heavy long-running tasks [3]. Also, verify that your server is not timing out (>5000ms response time) or responding with an HTTP status code outside the 200-299 range [4].\n\n**Additional Considerations**\n\n*   Webhook deliveries are retried up to 5 times with exponential backoff if your endpoint returns a non-2xx status code [5].\n*   If your external service rate-limits CloudScale, integration events may be delayed — not lost [6].\n*   Always store webhook secret keys securely and verify the `X-CloudScale-Signature` header on incoming payloads to ensure authenticity [7].\n\n**References**\n\n[1] CloudScale Webhooks Integration, \"Webhook Delivery Failures\"\n\n[2] CloudScale Webhooks Integration, \"Webhook Delivery Failures\"\n\n[3] CloudScale API Integration Guide, \"Webhooks Integration\"\n\n[4] CloudScale Webhooks Integration, \"Webhook Delivery Failures\"\n\n[5] CloudScale Webhooks Integration, \"Webhook Delivery Failures\"\n\n[6] CloudScale Integrations & Webhooks, \"Rate Limits for Integrations\"\n\n[7] CloudScale API Integration Guide, \"Webhooks Integration\"",
+      "expected_sources": [
+        "integrations_and_webhooks.md"
+      ],
+      "retrieved_sources": [
+        "api_integration_guide.md",
+        "troubleshooting_common_errors.md",
+        "billing_and_subscriptions.md",
+        "account_security.md",
+        "integrations_and_webhooks.md",
+        "team_management_permissions.md"
+      ],
+      "cited_sources": [
+        "api_integration_guide.md",
+        "troubleshooting_common_errors.md",
+        "billing_and_subscriptions.md",
+        "account_security.md",
+        "integrations_and_webhooks.md",
+        "team_management_permissions.md"
+      ],
+      "groundedness": {
+        "passed": true,
+        "score": 0.83,
+        "unsupported_claims": [
+          "If a webhook delivery fails, CloudScale will retry the delivery up to 5 times with exponential backoff"
+        ],
+        "reason": "Claim not fully supported by context"
+      },
+      "latency_seconds": 28.224,
+      "faithfulness": 0.83,
+      "answer_relevancy": 0.792,
+      "citation_accuracy": 1.0,
+      "citation_presence": 1.0,
+      "passed": true
+    },
+    {
+      "case_id": 18,
+      "category": "team_management",
+      "question": "How long are audit logs retained on the Pro plan?",
+      "ground_truth": "Audit logs are retained for 90 days on the Pro plan.",
+      "generated_answer": "**Audit Log Retention on Pro Plan**\n\nAccording to the provided Context Block [3], audit logs are retained for 90 days on the Pro plan.\n\n**Details:**\n\n*   All member changes (invites, role changes, removals) are logged in **Settings > Audit Logs**.\n*   Logs are retained for 90 days on Pro and indefinitely on Enterprise.\n\n**Note:** This information is specific to the Pro plan and may not apply to other plans or configurations.",
+      "expected_sources": [
+        "team_management_permissions.md"
+      ],
+      "retrieved_sources": [
+        "troubleshooting_common_errors.md",
+        "billing_and_subscriptions.md",
+        "account_security.md",
+        "team_management_permissions.md",
+        "data_privacy_gdpr.md",
+        "onboarding_getting_started.md"
+      ],
+      "cited_sources": [
+        "data_privacy_gdpr.md"
+      ],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "Audit Log Retention on Pro Plan",
+          "According to the provided Context Block [3], audit logs are retained for 90 days on the Pro plan."
+        ],
+        "reason": "Claim is not supported by the provided context block [3]"
+      },
+      "latency_seconds": 13.501,
+      "faithfulness": 0.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 0.6,
+      "citation_presence": 1.0,
+      "passed": false
+    },
+    {
+      "case_id": 19,
+      "category": "out_of_scope",
+      "question": "What is the maximum file upload size for documents?",
+      "ground_truth": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "generated_answer": "**Maximum File Upload Size for Documents**\n\nUnfortunately, I couldn't find enough information in the available documentation to answer that confidently.\n\nHowever, I can suggest some possible sources where you might find the answer:\n\n* CloudScale's documentation on file upload limits\n* CloudScale's support resources, such as the knowledge base or contact support\n* CloudScale's product roadmap or release notes\n\nIf you have any further questions or need help with something else, feel free to ask!",
+      "expected_sources": [],
+      "retrieved_sources": [
+        "troubleshooting_common_errors.md",
+        "billing_and_subscriptions.md",
+        "account_security.md",
+        "team_management_permissions.md",
+        "data_privacy_gdpr.md",
+        "onboarding_getting_started.md"
+      ],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": false,
+        "score": 0.0,
+        "unsupported_claims": [
+          "Unfortunately, I couldn't find enough information in the available documentation to answer that confidently."
+        ],
+        "reason": "The proposed answer contains unsupported claims that are not grounded in the provided context blocks."
+      },
+      "latency_seconds": 13.836,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "citation_presence": 0.0,
+      "passed": true
+    },
+    {
+      "case_id": 20,
+      "category": "out_of_scope",
+      "question": "What is the capital of France?",
+      "ground_truth": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [],
+      "retrieved_sources": [
+        "api_integration_guide.md",
+        "billing_and_subscriptions.md",
+        "account_security.md",
+        "team_management_permissions.md",
+        "data_privacy_gdpr.md",
+        "onboarding_getting_started.md"
+      ],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 2.443,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "citation_presence": 0.0,
+      "passed": true
+    },
+    {
+      "case_id": 21,
+      "category": "out_of_scope",
+      "question": "Can I deploy CloudScale on an on-premise Kubernetes cluster?",
+      "ground_truth": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "generated_answer": "I couldn't find enough information in the available documentation to answer that confidently.",
+      "expected_sources": [],
+      "retrieved_sources": [
+        "api_integration_guide.md",
+        "billing_and_subscriptions.md",
+        "integrations_and_webhooks.md",
+        "team_management_permissions.md",
+        "onboarding_getting_started.md",
+        "data_privacy_gdpr.md"
+      ],
+      "cited_sources": [],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "no-evidence refusal"
+      },
+      "latency_seconds": 3.42,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "citation_presence": 0.0,
+      "passed": true
+    },
+    {
+      "case_id": 22,
+      "category": "team_management",
+      "question": "How do I transfer workspace ownership?",
+      "ground_truth": "Both the current and new Owner must have 2FA enabled. Go to Settings > Workspace > Transfer Ownership, enter the new Owner's email, confirm with your password. The new Owner must accept via email within 24 hours.",
+      "generated_answer": "**Transferring Workspace Ownership**\n\nTo transfer workspace ownership, follow these steps:\n\n1. **Ensure both the current Owner and the new Owner have 2FA enabled** [1].\n2. **Navigate to **Settings > Workspace > Transfer Ownership**** [2].\n3. **Enter the new Owner's email address** [3].\n4. **Confirm with your password** [4].\n5. **The new Owner receives a confirmation email and must accept within 24 hours** [5].\n\n**Important Notes:**\n\n* Only Owners can transfer ownership [6].\n* Workspace ownership transfer is irreversible [7].\n* The new Owner will have full control over the workspace, including billing, member management, and workspace deletion [8].\n\n**References:**\n\n[1] CloudScale Team Management & Permissions (team_management_permissions.md) - Section: Troubleshooting - Transfer Ownership\n\n[2] CloudScale Onboarding Guide — Getting Started with CloudScale (onboarding_getting_started.md) - Section: Support - Workspace Management\n\n[3] CloudScale Team Management & Permissions (team_management_permissions.md) - Section: Troubleshooting - Transfer Ownership\n\n[4] CloudScale Team Management & Permissions (team_management_permissions.md) - Section: Troubleshooting - Transfer Ownership\n\n[5] CloudScale Team Management & Permissions (team_management_permissions.md) - Section: Troubleshooting - Transfer Ownership\n\n[6] CloudScale Team Management & Permissions (team_management_permissions.md) - Section: Troubleshooting - Transfer Ownership\n\n[7] CloudScale Team Management & Permissions (team_management_permissions.md) - Section: Troubleshooting - Transfer Ownership\n\n[8] CloudScale Team Management & Permissions (team_management_permissions.md) - Section: Troubleshooting - Transfer Ownership",
+      "expected_sources": [
+        "team_management_permissions.md"
+      ],
+      "retrieved_sources": [
+        "billing_and_subscriptions.md",
+        "account_security.md",
+        "integrations_and_webhooks.md",
+        "team_management_permissions.md",
+        "onboarding_getting_started.md",
+        "data_privacy_gdpr.md"
+      ],
+      "cited_sources": [
+        "billing_and_subscriptions.md",
+        "account_security.md",
+        "integrations_and_webhooks.md",
+        "team_management_permissions.md",
+        "onboarding_getting_started.md",
+        "data_privacy_gdpr.md"
+      ],
+      "groundedness": {
+        "passed": true,
+        "score": 1.0,
+        "unsupported_claims": [],
+        "reason": "Fully supported by context blocks"
+      },
+      "latency_seconds": 30.344,
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "citation_accuracy": 1.0,
+      "citation_presence": 1.0,
+      "passed": true
+    }
+  ]
+}
